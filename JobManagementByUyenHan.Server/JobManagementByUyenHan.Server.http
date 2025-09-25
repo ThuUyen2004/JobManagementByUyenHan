@@ -1,0 +1,6 @@
+@JobManagementByUyenHan.Server_HostAddress = http://localhost:5230
+
+GET {{JobManagementByUyenHan.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
